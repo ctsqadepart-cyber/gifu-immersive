@@ -1,0 +1,58 @@
+{
+ "routes": [
+  {
+   "id": "hida-classic",
+   "color": "#ff9f43",
+   "cruiseAltitude": 2600,
+   "stops": ["hida-no-sato", "takayama-jinya", "takayama-sanmachi", "hida-furukawa", "shirakawa-go"],
+   "name": {"zh-TW": "飛驒高山・白川鄉經典路線", "ja": "飛騨高山・白川郷 王道ルート", "en": "Classic Hida: Takayama to Shirakawa-gō"},
+   "description": {"zh-TW": "從飛驒之里出發，走訪高山陣屋與古老街道，再到飛驒古川，最後抵達世界遺產白川鄉。", "ja": "飛騨の里から高山陣屋と古い町並を巡り、飛騨古川を経て世界遺産の白川郷へ。", "en": "From Hida Folk Village through Takayama's Jin'ya and old town, on to Hida-Furukawa and finally World Heritage Shirakawa-gō."},
+   "duration": {"zh-TW": "建議 1～2 天", "ja": "目安 1〜2日", "en": "1–2 days"}
+  },
+  {
+   "id": "alps-onsen",
+   "color": "#54a0ff",
+   "cruiseAltitude": 3700,
+   "stops": ["takayama-sanmachi", "shinhotaka", "gero-onsen"],
+   "name": {"zh-TW": "北阿爾卑斯與名湯之旅", "ja": "北アルプスと名湯めぐり", "en": "Northern Alps & Famous Hot Springs"},
+   "description": {"zh-TW": "從高山出發飛越山岳，登上新穗高纜車，再南下日本三名泉之一的下呂溫泉。", "ja": "高山から山並みを越えて新穂高ロープウェイへ。最後は日本三名泉の下呂温泉へ南下します。", "en": "Fly from Takayama over the peaks to the Shinhotaka Ropeway, then south to Gero, one of Japan's three famous springs."},
+   "duration": {"zh-TW": "建議 2 天", "ja": "目安 2日", "en": "2 days"}
+  },
+  {
+   "id": "sengoku",
+   "color": "#ee5253",
+   "cruiseAltitude": 1300,
+   "stops": ["gifu-castle", "nagara-ukai", "ogaki-castle", "yoro-falls", "sekigahara"],
+   "name": {"zh-TW": "戰國史蹟：岐阜城到關原", "ja": "戦国史跡：岐阜城から関ケ原へ", "en": "Warring States Trail: Gifu Castle to Sekigahara"},
+   "description": {"zh-TW": "追隨織田信長與關原之戰的足跡，順遊長良川鵜飼與養老瀑布。", "ja": "織田信長と関ヶ原の戦いの足跡をたどり、長良川鵜飼や養老の滝にも立ち寄ります。", "en": "Follow Oda Nobunaga and the Battle of Sekigahara, with stops at the cormorant fishing and Yōrō Falls."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "seiryu",
+   "color": "#1dd1a1",
+   "cruiseAltitude": 1900,
+   "stops": ["mino-udatsu", "monet-pond", "gujo-hachiman", "gero-onsen"],
+   "name": {"zh-TW": "清流與和紙之鄉", "ja": "清流と和紙のふるさと", "en": "Clear Streams & Washi Country"},
+   "description": {"zh-TW": "美濃和紙老街、透明的莫內之池、水之城下町郡上八幡，最後在下呂溫泉放鬆。", "ja": "美濃和紙の町並み、透き通るモネの池、水の城下町・郡上八幡を巡り、下呂温泉でひと休み。", "en": "Washi-making Mino, crystal-clear Monet's Pond and the water town of Gujō Hachiman, ending with a soak in Gero."},
+   "duration": {"zh-TW": "建議 1～2 天", "ja": "目安 1〜2日", "en": "1–2 days"}
+  },
+  {
+   "id": "nakasendo",
+   "color": "#c8a2ff",
+   "cruiseAltitude": 1500,
+   "stops": ["ena-gorge", "naegi-castle", "magome"],
+   "name": {"zh-TW": "東濃・中山道漫步", "ja": "東濃・中山道さんぽ", "en": "Tōnō & the Nakasendō"},
+   "description": {"zh-TW": "惠那峽的奇岩、建在巨石上的苗木城，再沿中山道走進馬籠宿。", "ja": "恵那峡の奇岩、巨石の上の苗木城を経て、中山道の馬籠宿へ。", "en": "Ena Gorge's rocks and boulder-top Naegi Castle, then along the Nakasendō into Magome."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "grand",
+   "color": "#feca57",
+   "cruiseAltitude": 3700,
+   "stops": ["gifu-castle", "gujo-hachiman", "gero-onsen", "takayama-sanmachi", "shirakawa-go", "shinhotaka"],
+   "name": {"zh-TW": "岐阜縣縱貫大旅行", "ja": "岐阜県縦断グランドツアー", "en": "Grand Tour Across Gifu"},
+   "description": {"zh-TW": "從濃尾平原的岐阜城一路北上，跨越山脈直達北阿爾卑斯，一次看遍岐阜的地形變化。", "ja": "濃尾平野の岐阜城から北へ、山々を越えて北アルプスまで。岐阜の地形の変化を一気に体感します。", "en": "From Gifu Castle on the Nōbi Plain north across the mountains to the Northern Alps — the whole sweep of Gifu's landscape."},
+   "duration": {"zh-TW": "建議 3～4 天", "ja": "目安 3〜4日", "en": "3–4 days"}
+  }
+ ]
+}

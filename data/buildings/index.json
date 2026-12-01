@@ -1,0 +1,92 @@
+[
+ {
+  "id": "gifu",
+  "bbox": [
+   136.766,
+   35.429,
+   136.788,
+   35.444
+  ],
+  "file": "data/buildings/gifu.json"
+ },
+ {
+  "id": "ogaki",
+  "bbox": [
+   136.609,
+   35.357,
+   136.623,
+   35.367
+  ],
+  "file": "data/buildings/ogaki.json"
+ },
+ {
+  "id": "mino",
+  "bbox": [
+   136.906,
+   35.542,
+   136.92,
+   35.551
+  ],
+  "file": "data/buildings/mino.json"
+ },
+ {
+  "id": "gujo",
+  "bbox": [
+   136.954,
+   35.744,
+   136.972,
+   35.756
+  ],
+  "file": "data/buildings/gujo.json"
+ },
+ {
+  "id": "magome",
+  "bbox": [
+   137.563,
+   35.523,
+   137.571,
+   35.53
+  ],
+  "file": "data/buildings/magome.json"
+ },
+ {
+  "id": "gero",
+  "bbox": [
+   137.235,
+   35.802,
+   137.25,
+   35.814
+  ],
+  "file": "data/buildings/gero.json"
+ },
+ {
+  "id": "takayama",
+  "bbox": [
+   137.25,
+   36.134,
+   137.266,
+   36.147
+  ],
+  "file": "data/buildings/takayama.json"
+ },
+ {
+  "id": "furukawa",
+  "bbox": [
+   137.18,
+   36.232,
+   137.194,
+   36.241
+  ],
+  "file": "data/buildings/furukawa.json"
+ },
+ {
+  "id": "shirakawa",
+  "bbox": [
+   136.9,
+   36.251,
+   136.912,
+   36.265
+  ],
+  "file": "data/buildings/shirakawa.json"
+ }
+]

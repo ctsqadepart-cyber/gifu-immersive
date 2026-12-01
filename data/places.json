@@ -1,0 +1,1120 @@
+{
+ "regions": [
+  {
+   "id": "gifu",
+   "name": {
+    "zh-TW": "岐阜・西濃",
+    "ja": "岐阜・西濃",
+    "en": "Gifu City & Seinō"
+   }
+  },
+  {
+   "id": "chuno",
+   "name": {
+    "zh-TW": "中濃・清流",
+    "ja": "中濃・清流",
+    "en": "Chūnō (Clear Streams)"
+   }
+  },
+  {
+   "id": "tono",
+   "name": {
+    "zh-TW": "東濃・中山道",
+    "ja": "東濃・中山道",
+    "en": "Tōnō & Nakasendō"
+   }
+  },
+  {
+   "id": "hida",
+   "name": {
+    "zh-TW": "飛驒",
+    "ja": "飛騨",
+    "en": "Hida"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "gifu-castle",
+   "region": "gifu",
+   "category": "castle",
+   "coords": [
+    136.78222,
+    35.43389
+   ],
+   "elevation": 322.3,
+   "camera": {
+    "heading": 200,
+    "pitch": -28,
+    "range": 1600
+   },
+   "name": {
+    "zh-TW": "岐阜城（金華山）",
+    "ja": "岐阜城（金華山）",
+    "en": "Gifu Castle (Mt. Kinka)"
+   },
+   "summary": {
+    "zh-TW": "矗立在海拔 329 公尺金華山頂的山城，可搭纜車上山，俯瞰長良川與濃尾平原。",
+    "ja": "標高329メートルの金華山頂にそびえる山城。ロープウェーで登ると長良川と濃尾平野を一望できます。",
+    "en": "A mountaintop castle on 329-metre Mt. Kinka. A ropeway climbs to views over the Nagara River and the Nōbi Plain."
+   },
+   "history": {
+    "zh-TW": "此地原為稻葉山城，戰國時代齋藤道三以此為據點。1567 年織田信長攻下此城，取中國周朝發祥地「岐山」之意改名為「岐阜」，並開始使用「天下布武」印章，邁向統一天下。1600 年關原之戰前夕城池陷落，翌年廢城。現在的天守閣於 1956 年重建。",
+    "ja": "もとは稲葉山城と呼ばれ、戦国時代には斎藤道三が拠点としました。1567年に織田信長が攻略し、周の発祥の地「岐山」にちなんで「岐阜」と改名、「天下布武」の印を用いて天下統一へ歩み始めました。1600年の関ヶ原の戦いの前哨戦で落城し、翌年廃城。現在の天守は1956年に再建されたものです。",
+    "en": "Originally called Inabayama Castle, it was the base of the warlord Saitō Dōsan. Oda Nobunaga captured it in 1567, renamed the town Gifu after Mount Qi, the cradle of China's Zhou dynasty, and began using his 'rule the realm by force' seal. The castle fell just before the Battle of Sekigahara in 1600 and was abandoned the next year. The present keep was rebuilt in 1956."
+   },
+   "tips": {
+    "zh-TW": "金華山纜車單程約 4 分鐘；夏季週末常有夜間營業，可欣賞岐阜市夜景。",
+    "ja": "金華山ロープウェーは片道約4分。夏の週末などは夜間営業があり、岐阜市の夜景を楽しめます。",
+    "en": "The Mt. Kinka Ropeway takes about 4 minutes. Evening operation on many summer weekends offers night views of Gifu City."
+   },
+   "photos": [
+    {
+     "file": "Gifu Castle.jpg",
+     "author": "Alpsdake",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "岐阜城天守閣から4 - panoramio.jpg",
+     "author": "baggio4ever",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "岐阜城天守閣から1 - panoramio.jpg",
+     "author": "baggio4ever",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "岐阜城",
+    "en": "Gifu Castle"
+   },
+   "buildings": "gifu"
+  },
+  {
+   "id": "nagara-ukai",
+   "region": "gifu",
+   "category": "culture",
+   "coords": [
+    136.7765,
+    35.439
+   ],
+   "elevation": 17.5,
+   "camera": {
+    "heading": 110,
+    "pitch": -30,
+    "range": 1100
+   },
+   "name": {
+    "zh-TW": "長良川鵜飼",
+    "ja": "長良川鵜飼",
+    "en": "Nagara River Cormorant Fishing"
+   },
+   "summary": {
+    "zh-TW": "夏夜在篝火照亮的長良川上，鵜匠操控鸕鶿捕捉香魚，是延續超過 1300 年的傳統漁法。",
+    "ja": "夏の夜、かがり火に照らされた長良川で鵜匠が鵜を操りアユを獲る、1300年以上続く伝統漁法です。",
+    "en": "On summer nights, fishing masters guide cormorants to catch sweetfish by the light of bonfires — a tradition over 1,300 years old."
+   },
+   "history": {
+    "zh-TW": "長良川鵜飼歷史悠久，織田信長曾以鵜飼款待賓客並賜予鵜匠稱號。長良川的鵜匠身分為日本宮內廳式部職，是世襲的傳統職務。俳人松尾芭蕉在此留下名句「有趣卻終究哀傷的鵜舟啊」。2015 年「長良川鵜飼漁之技術」被指定為國家重要無形民俗文化財。",
+    "ja": "長良川の鵜飼は古い歴史を持ち、織田信長は客人を鵜飼でもてなし、鵜匠に称号を与えたと伝えられます。長良川の鵜匠は宮内庁式部職鵜匠という世襲の職です。松尾芭蕉は「おもしろうてやがてかなしき鵜舟かな」と詠みました。2015年に「長良川の鵜飼漁の技術」が国の重要無形民俗文化財に指定されました。",
+    "en": "Oda Nobunaga is said to have entertained guests with cormorant fishing here and granted the masters their title. Today's fishing masters hold hereditary posts in the Imperial Household Agency. The poet Bashō wrote of the boats as 'delightful, and soon after, sad'. The fishing technique was designated an Important Intangible Folk Cultural Property in 2015."
+   },
+   "tips": {
+    "zh-TW": "每年 5 月 11 日至 10 月 15 日舉行（滿月夜與漲水日休息），可搭觀覽船近距離觀賞。",
+    "ja": "毎年5月11日〜10月15日に開催（満月の夜と増水時は休み）。観覧船から間近に見られます。",
+    "en": "Held from 11 May to 15 October (no fishing on full-moon nights or when the river is high). Viewing boats sail alongside."
+   },
+   "photos": [
+    {
+     "file": "\"Ubune\" in Nagaragawa River and Mount Kinkazan.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Nagaragawa River at dusk and “Ubune\".jpg",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Mount Kinkazan and Sightseeing Boats in Nagaragawa River.jpg",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Port of Cormorant Fishing on the Nagaragawa River.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "長良川鵜飼",
+    "en": "Cormorant fishing on the Nagara River"
+   },
+   "buildings": "gifu"
+  },
+  {
+   "id": "ogaki-castle",
+   "region": "gifu",
+   "category": "castle",
+   "coords": [
+    136.61611,
+    35.36194
+   ],
+   "elevation": 6.0,
+   "camera": {
+    "heading": 330,
+    "pitch": -35,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "大垣城",
+    "ja": "大垣城",
+    "en": "Ōgaki Castle"
+   },
+   "summary": {
+    "zh-TW": "位於「水都」大垣市中心的平城，關原之戰時是西軍石田三成的大本營。",
+    "ja": "「水の都」大垣の中心に建つ平城。関ヶ原の戦いでは西軍・石田三成の本拠地となりました。",
+    "en": "A flatland castle in the heart of Ōgaki, the 'City of Water'. It served as the headquarters of Ishida Mitsunari's Western Army at Sekigahara."
+   },
+   "history": {
+    "zh-TW": "大垣城的起源可追溯到 16 世紀初，地處東西交通要衝。1600 年石田三成率西軍進駐此城，之後轉往關原決戰。四層天守曾於 1936 年列為國寶，1945 年毀於空襲，1959 年重建。大垣也是松尾芭蕉《奧之細道》旅程的終點。",
+    "ja": "大垣城の起源は16世紀初めにさかのぼり、東西交通の要衝に位置しました。1600年には石田三成率いる西軍が入城し、ここから関ヶ原へ向かいました。四層の天守は1936年に国宝に指定されましたが、1945年の空襲で焼失し、1959年に再建されました。大垣は松尾芭蕉『奥の細道』の結びの地でもあります。",
+    "en": "The castle dates back to the early 16th century and guarded a key east–west route. In 1600 Ishida Mitsunari's Western Army occupied it before marching to Sekigahara. The four-storey keep was named a National Treasure in 1936, burned in a 1945 air raid and was rebuilt in 1959. Ōgaki is also where Bashō ended his journey in 'The Narrow Road to the Deep North'."
+   },
+   "tips": {
+    "zh-TW": "城旁的水門川沿岸設有「奧之細道結之地紀念館」，春季可搭盆舟賞櫻。",
+    "ja": "近くの水門川沿いに「奥の細道むすびの地記念館」があり、春はたらい舟で桜を楽しめます。",
+    "en": "The Bashō memorial museum is nearby on the Suimon River, where tub-boat rides run during cherry-blossom season."
+   },
+   "photos": [
+    {
+     "file": "Ogaki Tenshu.JPG",
+     "author": "Kichiverde",
+     "license": "Public domain"
+    },
+    {
+     "file": "110319 ogaki cstl.jpg",
+     "author": "名古屋太郎",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Ogakimatsuri Funamachi Tama-no-i Yama.jpg",
+     "author": "gundam2345",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "大垣城",
+    "en": "Ōgaki Castle"
+   },
+   "buildings": "ogaki"
+  },
+  {
+   "id": "sekigahara",
+   "region": "gifu",
+   "category": "history",
+   "coords": [
+    136.466253,
+    35.365676
+   ],
+   "elevation": 133.1,
+   "camera": {
+    "heading": 280,
+    "pitch": -28,
+    "range": 2000
+   },
+   "name": {
+    "zh-TW": "關原古戰場",
+    "ja": "関ケ原古戦場",
+    "en": "Sekigahara Battlefield"
+   },
+   "summary": {
+    "zh-TW": "1600 年決定天下歸屬的「關原之戰」舊址，2020 年開館的岐阜關原古戰場紀念館可俯瞰整片戰場。",
+    "ja": "1600年に天下分け目の「関ヶ原の戦い」が行われた地。2020年開館の岐阜関ケ原古戦場記念館から戦場全体を見渡せます。",
+    "en": "Site of the 1600 Battle of Sekigahara that decided who would rule Japan. The museum opened in 2020 overlooks the whole battlefield."
+   },
+   "history": {
+    "zh-TW": "1600 年 10 月 21 日（慶長 5 年 9 月 15 日），德川家康率領的東軍與石田三成的西軍在此交戰，雙方兵力合計約 15 萬人以上，僅一天便分出勝負。此役奠定德川家的霸權，1603 年江戶幕府成立。關原自古就是交通要衝，飛鳥時代即設有「不破關」。",
+    "ja": "1600年10月21日（慶長5年9月15日）、徳川家康の東軍と石田三成の西軍がこの地で激突しました。両軍あわせて15万人以上ともいわれる大合戦は、わずか一日で決着。徳川の覇権が確立し、1603年に江戸幕府が開かれました。関ケ原は古くから交通の要衝で、飛鳥時代には不破関が置かれました。",
+    "en": "On 21 October 1600, Tokugawa Ieyasu's Eastern Army met Ishida Mitsunari's Western Army here. Over 150,000 troops took part, yet the battle was decided in a single day. It secured Tokugawa supremacy, and the Edo shogunate was founded in 1603. Sekigahara had long been a strategic pass; the ancient Fuwa Barrier was established here in the 7th century."
+   },
+   "tips": {
+    "zh-TW": "紀念館的劇場以影像重現戰況，頂樓展望室可對照各武將的陣地位置。",
+    "ja": "記念館のシアターで合戦を体感でき、屋上展望室からは各武将の陣跡を確認できます。",
+    "en": "The museum theatre recreates the battle, and the rooftop deck shows where each commander was positioned."
+   },
+   "photos": [
+    {
+     "file": "Sekigahara Battlefield Memorial Hall.jpg",
+     "author": "Bariston",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Site of Tokugawa Ieyasu's final position of the battle of Sekigahara.jpg",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Site of \"Shogiba\" at the battle of Sekigahara.jpg",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Rural View of Sekigahara, Gifu 20140206-1.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "岐阜関ケ原古戦場記念館",
+    "en": "Gifu Sekigahara Battlefield Memorial Museum"
+   }
+  },
+  {
+   "id": "yoro-falls",
+   "region": "gifu",
+   "category": "nature",
+   "coords": [
+    136.53356,
+    35.28037
+   ],
+   "elevation": 297.2,
+   "camera": {
+    "heading": 250,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "養老瀑布",
+    "ja": "養老の滝",
+    "en": "Yōrō Falls"
+   },
+   "summary": {
+    "zh-TW": "高約 30 公尺的瀑布，流傳著「泉水化為美酒」的孝子傳說，也是「日本瀑布百選」之一。",
+    "ja": "落差約30メートル。水が酒に変わったという孝子伝説で知られ、「日本の滝百選」にも選ばれています。",
+    "en": "A waterfall about 30 m high, famed for the legend of a dutiful son whose spring water turned into sake. It is one of Japan's 100 Best Waterfalls."
+   },
+   "history": {
+    "zh-TW": "相傳一位貧窮的樵夫為了年邁的父親四處找酒，在瀑布附近發現泉水竟是美酒。717 年元正天皇行幸此地後，將年號改為「養老」。附近的菊水泉也入選「名水百選」，周邊整備為養老公園。",
+    "ja": "貧しい木こりが年老いた父のために酒を探していたところ、滝のそばの泉が酒に変わっていたという伝説が残ります。717年に元正天皇がこの地に行幸し、元号を「養老」と改めました。近くの菊水泉は「名水百選」に選ばれ、一帯は養老公園として整備されています。",
+    "en": "Legend tells of a poor woodcutter searching for sake for his elderly father, who found a spring by the falls that had turned to sake. After Empress Genshō visited in 717, the era name was changed to Yōrō ('nurturing the aged'). The nearby Kikusui spring is one of Japan's 100 Best Waters, and the area is now Yōrō Park."
+   },
+   "tips": {
+    "zh-TW": "從停車場步行至瀑布約 25 分鐘；秋季楓紅尤其美麗。",
+    "ja": "駐車場から滝までは徒歩約25分。秋の紅葉が特に見事です。",
+    "en": "About a 25-minute walk from the car park. Autumn foliage is especially beautiful."
+   },
+   "photos": [
+    {
+     "file": "Yoro-waterfall.JPG",
+     "author": "Kikuhiko Mizusaki",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Yoro Falls 03-08 (2025).jpg",
+     "author": "Alpsdake",
+     "license": "CC0"
+    },
+    {
+     "file": "Yoro Falls 06-19 (2024).jpg",
+     "author": "Alpsdake",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {
+    "ja": "養老の滝",
+    "en": "Yōrō Falls"
+   }
+  },
+  {
+   "id": "mino-udatsu",
+   "region": "chuno",
+   "category": "townscape",
+   "coords": [
+    136.913197,
+    35.546783
+   ],
+   "elevation": 92.2,
+   "camera": {
+    "heading": 20,
+    "pitch": -38,
+    "range": 700
+   },
+   "name": {
+    "zh-TW": "美濃「卯建」老街",
+    "ja": "うだつの上がる町並み（美濃）",
+    "en": "Mino Udatsu Townscape"
+   },
+   "summary": {
+    "zh-TW": "屋頂兩側高起的防火牆「卯建（udatsu）」林立的商家町，也是美濃和紙的故鄉。",
+    "ja": "屋根の両端に防火壁「うだつ」を掲げた商家が並ぶ町並み。美濃和紙のふるさとです。",
+    "en": "A merchant quarter lined with 'udatsu' — raised firewalls on the roofs — and the home of Mino washi paper."
+   },
+   "history": {
+    "zh-TW": "江戶時代初期由金森長近規劃城下町，之後以和紙買賣而繁榮。富商競相在屋頂加裝裝飾華麗的卯建，因此日文以「卯建升不起來」形容人無法出人頭地。1999 年列為重要傳統建造物群保存地區；2014 年「本美濃紙」的技術登錄為聯合國教科文組織無形文化遺產。",
+    "ja": "江戸時代初めに金森長近が城下町を整え、のちに和紙の商いで栄えました。豪商たちは競って立派なうだつを上げたため、出世しないことを「うだつが上がらない」と言うようになったといわれます。1999年に重要伝統的建造物群保存地区に選定。2014年には「本美濃紙」の技術がユネスコ無形文化遺産に登録されました。",
+    "en": "Kanamori Nagachika laid out the town in the early Edo period, and it prospered through the paper trade. Wealthy merchants competed to build ornate udatsu — hence the Japanese idiom for someone who never gets ahead: 'their udatsu never rises'. The district was protected in 1999, and Hon-Minoshi papermaking was inscribed on UNESCO's Intangible Heritage list in 2014."
+   },
+   "tips": {
+    "zh-TW": "秋季的「美濃和紙燈藝術展」會在老街展出和紙燈作品。",
+    "ja": "秋の「美濃和紙あかりアート展」では町並みに和紙のあかりが灯ります。",
+    "en": "Each autumn the Mino Washi Akari Art Exhibition fills the streets with paper lanterns."
+   },
+   "photos": [
+    {
+     "file": "Mino Old Street.jpg",
+     "author": "おにく",
+     "license": "CC0"
+    },
+    {
+     "file": "Machiya in Mino-machi.jpg",
+     "author": "T.Kiya",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "うだつの上がる町並み (岐阜県美濃市) - panoramio.jpg",
+     "author": "gundam2345",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Ōishi Family's House 20211016.jpg",
+     "author": "先従隗始",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {
+    "ja": "美濃市美濃町伝統的建造物群保存地区"
+   },
+   "buildings": "mino"
+  },
+  {
+   "id": "monet-pond",
+   "region": "chuno",
+   "category": "nature",
+   "coords": [
+    136.82136,
+    35.65179
+   ],
+   "elevation": 226.0,
+   "camera": {
+    "heading": 0,
+    "pitch": -42,
+    "range": 400
+   },
+   "name": {
+    "zh-TW": "莫內之池（根道神社）",
+    "ja": "モネの池（根道神社）",
+    "en": "Monet's Pond (Nemichi Shrine)"
+   },
+   "summary": {
+    "zh-TW": "湧泉清澈見底，睡蓮與錦鯉宛如莫內名畫《睡蓮》，因社群網路爆紅的祕境池塘。",
+    "ja": "湧き水で透き通った池に睡蓮と鯉が浮かび、モネの名画『睡蓮』のようだとSNSで話題になった池です。",
+    "en": "A spring-fed pond so clear that its water lilies and koi resemble Monet's 'Water Lilies' — it went viral on social media."
+   },
+   "history": {
+    "zh-TW": "這座池塘位於關市板取地區根道神社參道旁，原本只是一處沒有名字的水池。2015 年前後照片在網路上廣為流傳，被稱為「莫內之池」，成為岐阜的新名勝。水質清澈來自山中湧泉。",
+    "ja": "関市板取の根道神社の参道脇にある名もない池でしたが、2015年ごろSNSで写真が広まり「モネの池」と呼ばれるようになりました。透明度の高さは山からの湧き水によるものです。",
+    "en": "This nameless pond beside Nemichi Shrine in Itadori, Seki City, became famous around 2015 when photos spread online and people began calling it 'Monet's Pond'. Its clarity comes from mountain spring water."
+   },
+   "tips": {
+    "zh-TW": "6～7 月睡蓮盛開；晴天上午光線最能拍出水的透明感。",
+    "ja": "睡蓮の見頃は6〜7月。晴れた日の午前中が透明感を撮るのにおすすめです。",
+    "en": "Lilies bloom in June–July. Sunny mornings best show the water's clarity."
+   },
+   "photos": [
+    {
+     "file": "Monet water lily02.JPG",
+     "author": "Hmori1960.earthbound",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Nemichi-Jinja, Seki, Japan (Unsplash).jpg",
+     "author": "Sora Sagano s_sagano",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {
+    "ja": "モネの池"
+   }
+  },
+  {
+   "id": "gujo-hachiman",
+   "region": "chuno",
+   "category": "castle",
+   "coords": [
+    136.96139,
+    35.75333
+   ],
+   "elevation": 332.3,
+   "camera": {
+    "heading": 160,
+    "pitch": -30,
+    "range": 1400
+   },
+   "name": {
+    "zh-TW": "郡上八幡城與水之城下町",
+    "ja": "郡上八幡城と水の城下町",
+    "en": "Gujō Hachiman Castle & Water Town"
+   },
+   "summary": {
+    "zh-TW": "雲海中浮現的「天空之城」，山腳下是清流與水道環繞的城下町，以「郡上舞」聞名。",
+    "ja": "雲海に浮かぶ「天空の城」と、清流と水路がめぐる城下町。「郡上おどり」で知られます。",
+    "en": "A 'castle in the sky' above sea clouds, overlooking a water-laced castle town famous for the Gujō Odori dance."
+   },
+   "history": {
+    "zh-TW": "1559 年遠藤盛數在八幡山築城。現在的天守建於 1933 年，是日本現存最古老的木造重建天守之一。城下町流淌著吉田川與小駄良川，「宗祇水」為首批入選「名水百選」的湧泉。每年夏天的郡上舞長達三十多個夜晚，盂蘭盆節期間更通宵起舞。",
+    "ja": "1559年、遠藤盛数が八幡山に城を築きました。現在の天守は1933年の建築で、木造再建天守として日本最古級です。城下町には吉田川や小駄良川が流れ、「宗祇水」は名水百選の第一号に選ばれました。夏の郡上おどりは三十夜以上続き、お盆には夜通し踊る「徹夜おどり」が行われます。",
+    "en": "Endō Morikazu built the first castle on Mt. Hachiman in 1559. The current keep, built in 1933, is among the oldest wooden reconstructed keeps in Japan. The Yoshida and Kodara rivers flow through town, and the Sōgi-sui spring was among the first selected as one of Japan's 100 Best Waters. The Gujō Odori runs for more than thirty nights each summer, with all-night dancing during Obon."
+   },
+   "tips": {
+    "zh-TW": "秋季清晨較容易看到雲海；城下町可體驗食品模型製作。",
+    "ja": "秋の早朝は雲海が出やすく、城下町では食品サンプル作り体験もできます。",
+    "en": "Autumn dawns are best for sea clouds. In town you can try making plastic food samples."
+   },
+   "photos": [
+    {
+     "file": "Gujo hachiman castle P8117454.jpg",
+     "author": "Akiyoshi's Room",
+     "license": "Public domain"
+    },
+    {
+     "file": "郡上八幡城 天守閣から1 - panoramio.jpg",
+     "author": "baggio4ever",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "郡上八幡 (岐阜県郡上市) - panoramio.jpg",
+     "author": "gundam2345",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "Gujo hachiman castle , 郡上八幡城 - panoramio (13).jpg",
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "width": 4638,
+    "height": 1600
+   },
+   "wiki": {
+    "ja": "郡上八幡城",
+    "en": "Gujō Hachiman Castle"
+   },
+   "buildings": "gujo"
+  },
+  {
+   "id": "magome",
+   "region": "tono",
+   "category": "townscape",
+   "coords": [
+    137.56748,
+    35.52655
+   ],
+   "elevation": 614.0,
+   "camera": {
+    "heading": 330,
+    "pitch": -36,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "馬籠宿（中山道）",
+    "ja": "馬籠宿（中山道）",
+    "en": "Magome-juku (Nakasendō)"
+   },
+   "summary": {
+    "zh-TW": "中山道沿線的石板坡道宿場町，保留江戶時代旅人歇腳的風情，也是文豪島崎藤村的故鄉。",
+    "ja": "中山道の石畳の坂道に沿った宿場町。江戸時代の旅の面影を残し、文豪・島崎藤村の故郷でもあります。",
+    "en": "A post town along a stone-paved slope of the Nakasendō, keeping the atmosphere of Edo-period travel. It is the birthplace of novelist Shimazaki Tōson."
+   },
+   "history": {
+    "zh-TW": "馬籠宿是連接江戶與京都的中山道上，從江戶起算第 43 個宿場。明治、大正年間曾兩度遭大火，現今街景是火災後重建並修復的成果。島崎藤村的長篇小說《黎明之前》即以此地為舞台。原屬長野縣山口村，2005 年越縣合併後成為岐阜縣中津川市的一部分。",
+    "ja": "馬籠宿は江戸と京都を結ぶ中山道の、江戸から数えて43番目の宿場です。明治・大正期の大火の後に復元された町並みが続きます。島崎藤村の長編『夜明け前』の舞台としても知られます。もとは長野県山口村でしたが、2005年の越県合併で岐阜県中津川市の一部となりました。",
+    "en": "Magome was the 43rd of the post stations on the Nakasendō between Edo and Kyoto, counting from Edo. The townscape was restored after major fires in the Meiji and Taishō eras. It is the setting of Tōson's epic novel 'Before the Dawn'. Formerly part of Yamaguchi Village in Nagano, it joined Nakatsugawa, Gifu, in a cross-prefecture merger in 2005."
+   },
+   "tips": {
+    "zh-TW": "從馬籠宿沿古道步行到妻籠宿約 8 公里（3 小時左右），途經馬籠峠。",
+    "ja": "馬籠宿から妻籠宿までは旧街道を歩いて約8km（約3時間）、馬籠峠を越えます。",
+    "en": "The old road to Tsumago-juku is about 8 km (around 3 hours) over Magome Pass."
+   },
+   "photos": [
+    {
+     "file": "Magome 2009 5.JPG",
+     "author": "Gryffindor",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "220727 Nakasendo Magome-juku Nakatsugawa Gifu pref Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "220727 Nakasendo Magome-juku Nakatsugawa Gifu pref Japan02s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Magome mountains.jpg",
+     "author": "Japanexperterna.se",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "Magome-juku(post town) , 馬籠宿 - panoramio (36).jpg",
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "width": 7032,
+    "height": 1600
+   },
+   "wiki": {
+    "ja": "馬籠宿",
+    "en": "Magome-juku"
+   },
+   "buildings": "magome"
+  },
+  {
+   "id": "naegi-castle",
+   "region": "tono",
+   "category": "castle",
+   "coords": [
+    137.48526,
+    35.51308
+   ],
+   "elevation": 426.6,
+   "camera": {
+    "heading": 40,
+    "pitch": -30,
+    "range": 1000
+   },
+   "name": {
+    "zh-TW": "苗木城跡",
+    "ja": "苗木城跡",
+    "en": "Naegi Castle Ruins"
+   },
+   "summary": {
+    "zh-TW": "建在木曾川畔巨大花崗岩上的山城遺跡，巨石與石垣交錯，展望台可遠眺惠那山。",
+    "ja": "木曽川沿いの巨大な花崗岩の上に築かれた山城跡。巨石と石垣が織りなす景観で、展望台から恵那山を望めます。",
+    "en": "Ruins of a mountain castle built atop huge granite boulders above the Kiso River, with views of Mt. Ena from the lookout."
+   },
+   "history": {
+    "zh-TW": "苗木城是遠山氏的居城，江戶時代為苗木藩（約一萬石）的藩廳，以小藩維持了近 270 年。城郭巧妙利用天然巨岩，建築直接架在岩盤上。明治初年廢城拆除，1981 年列為國家史跡，並入選「續日本 100 名城」。",
+    "ja": "苗木城は遠山氏の居城で、江戸時代には一万石余りの苗木藩の藩庁として約270年続きました。自然の巨岩を巧みに取り込み、建物を岩盤の上に直接建てていたのが特徴です。明治初めに廃城となり、1981年に国史跡に指定。「続日本100名城」にも選ばれています。",
+    "en": "Naegi was the seat of the Tōyama clan, whose small domain of about 10,000 koku lasted roughly 270 years through the Edo period. The castle made clever use of natural boulders, with buildings set directly on the rock. It was dismantled in the early Meiji era, designated a National Historic Site in 1981 and listed among the 'Continued Top 100 Japanese Castles'."
+   },
+   "tips": {
+    "zh-TW": "天守展望台位於岩頂，視野 360 度；步道多階梯，請穿好走的鞋。",
+    "ja": "岩の頂にある天守展望台は360度の眺望。階段が多いので歩きやすい靴で。",
+    "en": "The lookout on the summit rock gives 360° views. Expect many steps — wear good shoes."
+   },
+   "photos": [
+    {
+     "file": "Naegi Castle and Mount Ena.jpg",
+     "author": "Alpsdake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "苗木城 天守閣 - panoramio.jpg",
+     "author": "torao t",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "苗木城から蛭川方面 - panoramio.jpg",
+     "author": "torao t",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "苗木城",
+    "en": "Naegi Castle"
+   }
+  },
+  {
+   "id": "ena-gorge",
+   "region": "tono",
+   "category": "nature",
+   "coords": [
+    137.4053,
+    35.47839
+   ],
+   "elevation": 293.2,
+   "camera": {
+    "heading": 60,
+    "pitch": -30,
+    "range": 1700
+   },
+   "name": {
+    "zh-TW": "惠那峽",
+    "ja": "恵那峡",
+    "en": "Ena Gorge"
+   },
+   "summary": {
+    "zh-TW": "因大井水壩形成的人造湖峽谷，兩岸奇岩怪石林立，可搭遊覽船欣賞。",
+    "ja": "大井ダムによって生まれた人造湖の峡谷。両岸に奇岩が連なり、遊覧船から楽しめます。",
+    "en": "A gorge lake formed by the Ōi Dam, lined with strangely shaped rocks best seen from a sightseeing boat."
+   },
+   "history": {
+    "zh-TW": "1924 年完工的大井水壩是日本第一座正式的水壩式水力發電所，由「電力王」福澤桃介主導興建，木曾川因此形成峽谷湖。「惠那峽」之名由地理學家志賀重昂於 1920 年命名。四季景色各異，春櫻秋楓尤其著名。",
+    "ja": "1924年に完成した大井ダムは、「電力王」福沢桃介が手がけた日本初の本格的なダム式発電所で、木曽川がせき止められて峡谷の湖が生まれました。「恵那峡」の名は1920年に地理学者・志賀重昂が名付けたものです。春の桜、秋の紅葉が特に美しい名所です。",
+    "en": "The Ōi Dam, completed in 1924 under 'power king' Fukuzawa Momosuke, was Japan's first full-scale dam-type hydroelectric plant; it flooded the Kiso River into this gorge lake. Geographer Shiga Shigetaka named it Ena-kyō in 1920. Spring cherry blossoms and autumn leaves are especially fine."
+   },
+   "tips": {
+    "zh-TW": "遊覽船航程約 30 分鐘，可近看「獅子岩」「屏風岩」等奇岩。",
+    "ja": "遊覧船は約30分。獅子岩や屏風岩などの奇岩を間近に見られます。",
+    "en": "The 30-minute cruise passes rocks such as Lion Rock and Folding-Screen Rock."
+   },
+   "photos": [
+    {
+     "file": "Ena Ravine.JPG",
+     "author": "Alpsdake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Enakyo01.jpg",
+     "author": "takami torao (Koiroha (talk) 10:45, 9 December 2009 (UTC))",
+     "license": "Public domain"
+    },
+    {
+     "file": "Enakyo kasaishi01.jpg",
+     "author": "takami torao (Koiroha (talk) 10:43, 9 December 2009 (UTC))",
+     "license": "Public domain"
+    }
+   ],
+   "wiki": {
+    "ja": "恵那峡",
+    "en": "Ena Gorge"
+   }
+  },
+  {
+   "id": "gero-onsen",
+   "region": "hida",
+   "category": "onsen",
+   "coords": [
+    137.24358,
+    35.80889
+   ],
+   "elevation": 378.7,
+   "camera": {
+    "heading": 300,
+    "pitch": -32,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "下呂溫泉",
+    "ja": "下呂温泉",
+    "en": "Gero Onsen"
+   },
+   "summary": {
+    "zh-TW": "與有馬、草津並稱「日本三名泉」，泉質滑順被譽為「美人湯」，飛驒川畔溫泉街林立。",
+    "ja": "有馬・草津と並ぶ「日本三名泉」。なめらかな湯は「美人の湯」と呼ばれ、飛騨川沿いに温泉街が広がります。",
+    "en": "One of Japan's 'Three Famous Springs' with Arima and Kusatsu. Its silky water is called a 'beauty bath', and inns line the Hida River."
+   },
+   "history": {
+    "zh-TW": "下呂溫泉相傳於 10 世紀前後被發現。據說 1265 年源泉一度中斷，一隻白鷺飛到飛驒川河灘指引新的泉源，留下「白鷺傳說」。江戶時代儒學家林羅山將下呂與有馬、草津並列為天下三名泉。",
+    "ja": "下呂温泉は10世紀ごろに発見されたと伝わります。1265年に湯が止まった際、一羽の白鷺が飛騨川の河原に新しい源泉を知らせたという「白鷺伝説」が残ります。江戸時代の儒学者・林羅山が有馬・草津と並ぶ天下の三名泉に数えました。",
+    "en": "Gero's springs are said to have been discovered around the 10th century. When the spring stopped flowing in 1265, legend says a white heron led people to a new source on the Hida riverbed. The Edo-period scholar Hayashi Razan ranked Gero alongside Arima and Kusatsu as the three finest springs in the land."
+   },
+   "tips": {
+    "zh-TW": "溫泉街有多處免費足湯；「下呂溫泉合掌村」保存了從白川鄉移築的合掌屋。",
+    "ja": "温泉街には無料の足湯が点在。「下呂温泉合掌村」では白川郷から移築した合掌家屋が見られます。",
+    "en": "Free foot baths dot the town. Gero Onsen Gasshō Village preserves farmhouses relocated from Shirakawa-gō."
+   },
+   "photos": [
+    {
+     "file": "260125 Gero Onsen Gero Gifu pref Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Gero Hot Spring from Express \"Hida\" of Takayama Main Line 20150124.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "下呂大橋 - panoramio.jpg",
+     "author": "westyonda",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "下呂温泉"
+   },
+   "buildings": "gero"
+  },
+  {
+   "id": "takayama-sanmachi",
+   "region": "hida",
+   "category": "townscape",
+   "coords": [
+    137.25946,
+    36.140175
+   ],
+   "elevation": 575.2,
+   "camera": {
+    "heading": 290,
+    "pitch": -36,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "飛驒高山 古老街道（三町）",
+    "ja": "飛騨高山 古い町並（三町）",
+    "en": "Takayama Old Town (Sanmachi)"
+   },
+   "summary": {
+    "zh-TW": "格子窗町家與釀酒廠的杉玉相連，被稱為「飛驒小京都」，早晨還有宮川朝市。",
+    "ja": "格子の町家や造り酒屋の杉玉が続く「飛騨の小京都」。朝は宮川朝市もにぎわいます。",
+    "en": "Latticed merchant houses and sake breweries with cedar balls fill this 'Little Kyoto of Hida', with the Miyagawa morning market nearby."
+   },
+   "history": {
+    "zh-TW": "1586 年起金森長近在此築城並整備城下町。1692 年飛驒成為江戶幕府直轄的「天領」，商人文化隨之興盛，木工技藝高超的「飛驒工匠」聞名全國。三町於 1979 年列為重要傳統建造物群保存地區。春秋兩季的高山祭為日本三大美祭之一，2016 年登錄聯合國教科文組織無形文化遺產。",
+    "ja": "1586年以降、金森長近が城と城下町を整えました。1692年に飛騨は幕府直轄の天領となり、町人文化が花開きました。木工の名手「飛騨の匠」は全国に知られます。三町は1979年に重要伝統的建造物群保存地区に選定。春と秋の高山祭は日本三大美祭の一つで、2016年にユネスコ無形文化遺産に登録されました。",
+    "en": "From 1586 Kanamori Nagachika built a castle and laid out the town. In 1692 Hida came under the shogunate's direct rule, and merchant culture flourished; Hida's master carpenters became famous nationwide. Sanmachi was protected in 1979. The spring and autumn Takayama Festivals, among Japan's most beautiful, were inscribed on UNESCO's Intangible Heritage list in 2016."
+   },
+   "tips": {
+    "zh-TW": "宮川朝市每天早上約 7 點開始；造酒廠多提供試飲。",
+    "ja": "宮川朝市は毎朝7時ごろから。造り酒屋では試飲も楽しめます。",
+    "en": "The Miyagawa morning market opens around 7 a.m. Many breweries offer tastings."
+   },
+   "photos": [
+    {
+     "file": "260923 Sanmachi Takayama Japan03s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Sammachi Traditional Building Important Preservation Districts in Takayama, Gifu in a snowy day 5.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Nakabashi Bridge on Miyagawa River 20150123-1.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "上三之町 Upper 3-cho, Takayama - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "三町 (高山市)"
+   },
+   "buildings": "takayama"
+  },
+  {
+   "id": "takayama-jinya",
+   "region": "hida",
+   "category": "history",
+   "coords": [
+    137.258,
+    36.1397
+   ],
+   "elevation": 575.8,
+   "camera": {
+    "heading": 60,
+    "pitch": -38,
+    "range": 550
+   },
+   "name": {
+    "zh-TW": "高山陣屋",
+    "ja": "高山陣屋",
+    "en": "Takayama Jin'ya"
+   },
+   "summary": {
+    "zh-TW": "江戶幕府管理飛驒的官署，是全日本唯一主要建築完整留存的郡代、代官所。",
+    "ja": "江戸幕府が飛騨を治めた役所。主要な建物が現存する全国唯一の郡代・代官所です。",
+    "en": "The shogunate's local government office for Hida — the only one in Japan whose main buildings survive."
+   },
+   "history": {
+    "zh-TW": "1692 年飛驒成為幕府直轄地後，原金森家的宅邸改作官署，派駐代官（後為郡代）治理，直到 1868 年明治維新的 177 年間共有 25 任官員。明治以後持續作為地方政府辦公廳使用到 1969 年，之後修復開放參觀，為國家史跡。",
+    "ja": "1692年に飛騨が幕府の直轄地となると、金森家の下屋敷が役所となり、代官（のち郡代）が置かれました。1868年までの177年間に25代の代官・郡代が着任しています。明治以降も1969年まで役所として使われ、その後復元されて公開されています。国史跡です。",
+    "en": "When Hida came under direct shogunate rule in 1692, a former Kanamori residence became the government office, headed by an intendant (later a district governor). Twenty-five officials served here over 177 years until 1868. It remained a government office until 1969, then was restored and opened to the public as a National Historic Site."
+   },
+   "tips": {
+    "zh-TW": "陣屋前廣場每天早上也有朝市，與宮川朝市並稱高山兩大朝市。",
+    "ja": "陣屋前の広場でも毎朝「陣屋前朝市」が開かれます。",
+    "en": "The Jin'ya-mae morning market is held in front of the gate every morning."
+   },
+   "photos": [
+    {
+     "file": "Takayama Jinya Entrance 201706.jpg",
+     "author": "Wpcpey",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "Takayama Jinya House in a snowy day 20150123.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Garden of Takayama Jinya House 20150123-4.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "高山陣屋",
+    "en": "Takayama Jin'ya"
+   },
+   "buildings": "takayama"
+  },
+  {
+   "id": "hida-no-sato",
+   "region": "hida",
+   "category": "culture",
+   "coords": [
+    137.23444,
+    36.13225
+   ],
+   "elevation": 649.6,
+   "camera": {
+    "heading": 320,
+    "pitch": -36,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "飛驒之里（飛驒民俗村）",
+    "ja": "飛騨の里（飛騨民俗村）",
+    "en": "Hida Folk Village (Hida no Sato)"
+   },
+   "summary": {
+    "zh-TW": "將飛驒各地的合掌造等古民宅移築到池畔的戶外博物館，重現山村的四季生活。",
+    "ja": "飛騨各地の合掌造りなどの古民家を池のほとりに移築した野外博物館。山村の四季の暮らしを伝えます。",
+    "en": "An open-air museum where gasshō-style farmhouses from across Hida have been relocated around a pond, recreating mountain-village life."
+   },
+   "history": {
+    "zh-TW": "隨著水壩建設與人口外移，飛驒許多傳統民宅面臨消失。高山市將這些建築遷移保存，於 1971 年開放「飛驒之里」，園內有 30 棟以上古民家，其中包括國家重要文化財，並示範稻草工藝與傳統手工藝。",
+    "ja": "ダム建設や過疎化で失われつつあった飛騨の古民家を移築保存するため、1971年に「飛騨の里」が開園しました。国の重要文化財を含む30棟以上の建物があり、わら細工など伝統工芸の実演も行われます。",
+    "en": "As dam construction and depopulation threatened Hida's traditional houses, Takayama relocated and preserved them, opening Hida no Sato in 1971. More than 30 buildings stand here, including Important Cultural Properties, with demonstrations of straw work and other crafts."
+   },
+   "tips": {
+    "zh-TW": "冬季週末常舉辦點燈活動，雪中的合掌屋格外夢幻。",
+    "ja": "冬の週末にはライトアップが行われることがあり、雪の合掌造りが幻想的です。",
+    "en": "Winter weekend light-ups make the snowy farmhouses magical."
+   },
+   "photos": [
+    {
+     "file": "JP-Takayama-hida-no-sato-2.jpg",
+     "author": "Balou46",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Japan 110416 Hida No Sato 01.jpg",
+     "author": "Oren Rozen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Hida Folk Village, May 2017.jpg",
+     "author": "Celuici",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Circular Rice Paddy At Hida Folk Village (30203457).jpeg",
+     "author": "Mark Bucayan",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "飛騨民俗村",
+    "en": "Hida Minzoku Mura Folk Village"
+   }
+  },
+  {
+   "id": "hida-furukawa",
+   "region": "hida",
+   "category": "townscape",
+   "coords": [
+    137.18734,
+    36.23502
+   ],
+   "elevation": 495.4,
+   "camera": {
+    "heading": 200,
+    "pitch": -38,
+    "range": 700
+   },
+   "name": {
+    "zh-TW": "飛驒古川 瀨戶川與白壁土藏街",
+    "ja": "飛騨古川 瀬戸川と白壁土蔵街",
+    "en": "Hida-Furukawa: Seto River & White Storehouses"
+   },
+   "summary": {
+    "zh-TW": "白牆土藏倉庫沿著瀨戶川延伸，水渠中悠游著上千尾鯉魚，散發寧靜的城下町氣息。",
+    "ja": "白壁の土蔵が瀬戸川沿いに続き、水路には約1000匹の鯉が泳ぐ、落ち着いた城下町です。",
+    "en": "White-walled storehouses line the Seto River canal, where around a thousand carp swim through a quiet castle town."
+   },
+   "history": {
+    "zh-TW": "飛驒古川同樣由金森家整備城下町，瀨戶川原為灌溉與防火而開鑿的用水路。每年 4 月 19、20 日的「古川祭」以震撼的「起太鼓」聞名，2016 年隨「山・鉾・屋台行事」登錄聯合國教科文組織無形文化遺產。此地也因成為動畫電影取景參考而吸引許多旅客。",
+    "ja": "飛騨古川も金森氏が城下町を整え、瀬戸川は農業用水と防火のために開かれた用水路です。毎年4月19・20日の「古川祭」は勇壮な「起し太鼓」で知られ、2016年に「山・鉾・屋台行事」の一つとしてユネスコ無形文化遺産に登録されました。アニメ映画のモデル地としても多くの人が訪れます。",
+    "en": "Furukawa's castle town was also laid out by the Kanamori clan, and the Seto River is a canal dug for irrigation and firefighting. The Furukawa Festival on 19–20 April is famous for its thunderous Okoshi-daiko drum, inscribed by UNESCO in 2016 among Japan's float festivals. The town also draws visitors as a reference location for a popular anime film."
+   },
+   "tips": {
+    "zh-TW": "冬季鯉魚會移到池中避寒，約 4～11 月可見瀨戶川的鯉魚。",
+    "ja": "冬の間、鯉は池に移されます。瀬戸川で見られるのはおおむね4〜11月です。",
+    "en": "The carp winter in a pond; you can see them in the canal roughly from April to November."
+   },
+   "photos": [
+    {
+     "file": "Setogawa River flowing near Honkoji Temple in Fukukawa, Hida, Gifu.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Street in the north of Setogawa River (west).JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Street in the north of Setogawa River (east).JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "飛騨市"
+   },
+   "buildings": "furukawa"
+  },
+  {
+   "id": "shirakawa-go",
+   "region": "hida",
+   "category": "heritage",
+   "coords": [
+    136.90639,
+    36.25694
+   ],
+   "elevation": 494.8,
+   "camera": {
+    "heading": 190,
+    "pitch": -36,
+    "range": 1150
+   },
+   "name": {
+    "zh-TW": "白川鄉合掌村（荻町）",
+    "ja": "白川郷 合掌造り集落（荻町）",
+    "en": "Shirakawa-gō Gasshō Village (Ogimachi)"
+   },
+   "summary": {
+    "zh-TW": "世界遺產合掌造聚落，陡峭的茅草屋頂如雙手合十，冬季點燈如童話世界。",
+    "ja": "世界遺産の合掌造り集落。手を合わせたような急勾配の茅葺き屋根が並び、冬のライトアップは幻想的です。",
+    "en": "A World Heritage village of steep thatched 'praying hands' roofs, fairy-tale-like when lit up in winter."
+   },
+   "history": {
+    "zh-TW": "合掌造是為了承受大雪而發展出的屋頂形式，屋頂閣樓過去用於養蠶。荻町保存了一百多棟合掌造建築，1995 年與富山縣五箇山一同登錄為聯合國教科文組織世界遺產。屋頂每隔數十年需要重新鋪草，至今仍靠村民互助的「結（yui）」共同完成。",
+    "ja": "合掌造りは豪雪に耐えるために生まれた屋根の形で、屋根裏はかつて養蚕に使われました。荻町には100棟以上の合掌造りが残り、1995年に富山県の五箇山とともにユネスコ世界遺産に登録されました。数十年ごとの屋根の葺き替えは、今も村人の助け合い「結（ゆい）」で行われています。",
+    "en": "Gasshō-zukuri roofs evolved to bear heavy snow, and their attics were once used for raising silkworms. Ogimachi preserves more than a hundred such houses and, with Gokayama in Toyama, was inscribed as a UNESCO World Heritage Site in 1995. Re-thatching every few decades is still done through 'yui', the villagers' tradition of mutual help."
+   },
+   "tips": {
+    "zh-TW": "荻町城跡展望台可俯瞰整個聚落；冬季點燈需事先預約。",
+    "ja": "荻町城跡展望台から集落を一望できます。冬のライトアップは事前予約制です。",
+    "en": "The Ogimachi Castle Ruins lookout gives the classic overview. Winter light-up viewing requires advance booking."
+   },
+   "photos": [
+    {
+     "file": "Ogi Shirakawa-gō, Gifu, Japan.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "合掌村 Gassho-zukuri Village - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Gassho houses at shirakawa - panoramio.jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "白川郷(ドライブイン天守閣の展望台から) - panoramio.jpg",
+     "author": "gundam2345",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "白川郷(荻町城跡の展望台から) - panoramio.jpg",
+     "author": "gundam2345",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Shirakawago Ogimachi, february 2008 (2274408982).jpg",
+     "author": "tsuda from Tsushima, Aichi, Japan",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "panorama": {
+    "file": "Shirakawa go , 白川郷 - panoramio (9).jpg",
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "width": 4242,
+    "height": 900
+   },
+   "viewpoint": {
+    "coords": [
+     136.90796,
+     36.26295
+    ],
+    "elevation": 543.4
+   },
+   "wiki": {
+    "ja": "白川郷・五箇山の合掌造り集落",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama"
+   },
+   "buildings": "shirakawa"
+  },
+  {
+   "id": "shinhotaka",
+   "region": "hida",
+   "category": "nature",
+   "coords": [
+    137.58036,
+    36.28278
+   ],
+   "elevation": 1297.6,
+   "camera": {
+    "heading": 80,
+    "pitch": -20,
+    "range": 3000
+   },
+   "name": {
+    "zh-TW": "新穗高纜車（北阿爾卑斯）",
+    "ja": "新穂高ロープウェイ（北アルプス）",
+    "en": "Shinhotaka Ropeway (Northern Alps)"
+   },
+   "summary": {
+    "zh-TW": "日本唯一的雙層纜車，一路攀升到海拔約 2156 公尺，近觀北阿爾卑斯的雄偉山稜。",
+    "ja": "日本唯一の2階建てゴンドラで標高約2156メートルへ。北アルプスの雄大な稜線を間近に望めます。",
+    "en": "Japan's only double-decker gondola climbs to about 2,156 m for close-up views of the Northern Alps."
+   },
+   "history": {
+    "zh-TW": "新穗高纜車於 1970 年開業，位於奧飛驒溫泉鄉。第二段採用雙層車廂，山頂的西穗高口站設有展望台，可眺望槍岳、西穗高岳與笠岳。冬季山頂積雪厚，是欣賞雪山與樹冰的熱門地點。",
+    "ja": "新穂高ロープウェイは1970年に開業し、奥飛騨温泉郷にあります。第2ロープウェイは2階建てゴンドラで、山頂の西穂高口駅の展望台からは槍ヶ岳、西穂高岳、笠ヶ岳を望めます。冬は深い雪に覆われ、雪山や樹氷を楽しめます。",
+    "en": "Opened in 1970 in the Okuhida hot-spring area, the ropeway's second section uses double-decker cabins. The observation deck at Nishi-Hotakaguchi summit station faces Mt. Yari, Mt. Nishi-Hotaka and Mt. Kasa. In winter the summit is deep in snow, a popular spot for snowy peaks and rime ice."
+   },
+   "tips": {
+    "zh-TW": "山頂氣溫比山腳低約 10 度以上，夏天也請攜帶外套。",
+    "ja": "山頂は麓より10℃以上低いことも。夏でも上着を持参しましょう。",
+    "en": "The summit can be over 10 °C colder than the base — bring a jacket even in summer."
+   },
+   "photos": [
+    {
+     "file": "Shinhotaka Ropeway and Mount Kasa.jpg",
+     "author": "Alpsdake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "鍋平から西穂を見る - panoramio.jpg",
+     "author": "Mamusi Taka",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "View around Shinhotaka Onsen Station.jpg",
+     "author": "Tmv",
+     "license": "CC BY 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "新穂高ロープウェイ",
+    "en": "Shinhotaka Ropeway"
+   }
+  }
+ ]
+}

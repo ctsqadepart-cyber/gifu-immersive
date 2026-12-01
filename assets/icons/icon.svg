@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 網站圖示：深藍夜空、夕陽與飛驒山脈 -->
+  <rect width="64" height="64" rx="14" fill="#0f1720"/>
+  <circle cx="45" cy="20" r="7" fill="#ffb547"/>
+  <path d="M6 52 L24 24 L33 37 L41 28 L58 52 Z" fill="#4fd1c5"/>
+  <path d="M24 24 L29 31.8 L26 30 L22 33 Z" fill="#eef3f8"/>
+</svg>
